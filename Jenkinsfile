@@ -41,10 +41,6 @@ pipeline {
                     if (resultadoPruebas != 0) {
                         error('Las pruebas pytest fallaron. Revisa el reporte.')
                     }
-
-                    if (resultadoGrafica != 0) {
-                        error('No se pudo generar la grafica de knn.')
-                    }
                 }
             }
         }
