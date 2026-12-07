@@ -2,7 +2,7 @@ import numpy as np
 import pandas as pd
 from pathlib import Path
 
-def maximo_por_usuario_y_finde():
+def maximo_por_usuario_y_finde(lecturas):
     etl=defaultdict(list)
     final={}
     for i in lecturas:
