@@ -38,16 +38,6 @@ pipeline {
                         returnStatus: true
                     )
 
-                    int resultadoGrafica = sh(
-                        script: '''
-                            docker run --rm \
-                                -v "${WORKSPACE}/reports:/app/reports" \
-                                etl-pytest:${BUILD_NUMBER} \
-                                python -c "from theta import maximo_por_usuario_y_finde; maximo_por_usuario_y_finde(lecturas)"
-                        ''',
-                        returnStatus: true
-                    )
-
                     if (resultadoPruebas != 0) {
                         error('Las pruebas pytest fallaron. Revisa el reporte.')
                     }
