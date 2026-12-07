@@ -11,7 +11,7 @@ def test_maximo_por_usuario_y_finde():
     ]
     datos = maximo_por_usuario_y_finde(lecturas)
 
+    assert datos is not None
     assert len(datos) > 0
- 
 
 

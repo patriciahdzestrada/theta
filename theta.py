@@ -1,6 +1,7 @@
 import numpy as np
 import pandas as pd
 from pathlib import Path
+from collections import defaultdict
 
 def maximo_por_usuario_y_finde(lecturas):
     etl=defaultdict(list)
